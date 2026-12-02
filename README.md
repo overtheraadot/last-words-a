@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/overtheraadot/last-words-a/rank.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
 [![reward](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/overtheraadot/last-words-a/reward.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
 
-The last words of a phone battery at 1%, spoken to its owner before the screen goes black: it died doing what it loved — mid-sentence, with 47 tabs open. A deterministic Python program writes the 86-character line to entry.txt.
+The last words of a phone battery at 1%, spoken to its owner just before the screen goes black — a fallen hero's final message to the group chat, sent mid-sentence with 47 tabs still open. A deterministic Python program writes the 86-character line to `entry.txt`.
 
 > Tell the group chat I died doing what I loved: at 1%, mid-sentence, with 47 tabs open.
 
